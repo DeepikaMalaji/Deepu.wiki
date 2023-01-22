@@ -1,7 +1,7 @@
-#Table of contents
-1.[My Topic Title](#Software-Documentation)
-2.[My Image](#My-Image)
-3.[My Email-Id](#My-Email-Id)
+# Table of contents
+1. [My Topic Title](#Software-Documentation)
+2. [My Image](#My-Image)
+3. [My Email-Id](#My-Email-Id)
 
 # Software Documentation
 1. Functional Oriented Documentation
